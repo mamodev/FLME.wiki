@@ -1,31 +1,18 @@
-<div class="titlepage">
-
 ![image](cherubinFrontespizio.eps)
-
-<div class="center">
 
 UNIVERSITÀ DI PISA  
 Laurea Triennale in Informatica
 
-</div>
-
-<div class="center">
-
 **A user-friendly framework for cross-device asynchronous Federated
 Learning**
 
-</div>
 
-Relatore: **  
-Prof: Massimo Torquati **  
-Prof: Patrizo Dazzi****
+Relatori:
+Prof: Massimo Torquati
+Prof: Patrizo Dazzi
 
-Candidato: **  
-Marco Morozzi**
-
-  
-
-</div>
+Candidato:
+Marco Morozzi
 
 # Introduzione
 
