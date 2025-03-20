@@ -1,0 +1,1 @@
+In questa sezione viene riportato lo studio di Tesi che ha condotto alla creazione di questo framework
